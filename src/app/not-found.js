@@ -10,7 +10,7 @@ export default function NotFound() {
   return (
     <>
       <h1>Page not found</h1>
-      <p className={styles.intro}>{"The page you're looking for wasn't found."}</p>
+      <p className={styles.intro}>The page you’re looking for wasn’t found.</p>
       <ul className={styles.links}>
         <li>
           <Link className={styles.link} href="/">

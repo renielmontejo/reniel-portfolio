@@ -11,7 +11,7 @@ export default function ServicesPage() {
       <h1>My Services</h1>
       <p className={styles.intro}>[Service list]</p>
       <section className={styles.contact} id="contact">
-        <h2>Start a project</h2>
+        <h2 className={styles.contactTitle}>Start a project</h2>
         <p className={styles.intro}>[Contact details]</p>
       </section>
     </>

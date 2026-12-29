@@ -9,7 +9,7 @@ export const metadata = {
 export default function OverviewPage() {
   return (
     <>
-      <h1>{"I'm Reniel Montejo, a software developer."}</h1>
+      <h1>I’m Reniel Montejo, a software developer.</h1>
       <p className={styles.intro}>[Short introduction]</p>
     </>
   );

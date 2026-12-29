@@ -14,7 +14,7 @@ The project is in Phase 1. It has a responsive layout and placeholder pages. Tex
 
 ## Requirements
 
-- Node.js 20.9 or newer
+- Node.js 26
 - npm
 - Internet access when building, because `next/font` downloads Inter and JetBrains Mono from Google Fonts
 
@@ -49,6 +49,7 @@ No environment variables are needed yet. See `.env.example`.
 │   │   ├── projects/page.js     All Projects
 │   │   ├── services/page.js     My Services and the contact section
 │   │   ├── globals.css          Reset, design variables, base type and focus styles
+│   │   ├── icon.svg             Browser tab icon
 │   │   ├── layout.js            Shared layout, fonts and title template
 │   │   ├── layout.module.css    Column layout and skip link
 │   │   ├── not-found.js         404 page
