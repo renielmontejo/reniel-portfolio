@@ -21,6 +21,8 @@ export const metadata = {
     default: "Reniel Montejo | Software Developer",
   },
   description: "Portfolio of Reniel Montejo, software developer.",
+  // Hides the unfinished site from search engines. Remove at launch.
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }) {
