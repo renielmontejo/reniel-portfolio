@@ -58,10 +58,13 @@ The tests run against the production build on port 3100, so they do not clash wi
 
 After a run, `npx playwright show-report` opens the results. Failed tests include a trace.
 
+GitHub Actions runs `npm audit` and `npm run check` on pull requests and on pushes to `main`. If a run fails, its test report is kept for 7 days.
+
 ## Folder structure
 
 ```text
 .
+├── .github/workflows/ci.yml  Quality checks on GitHub
 ├── src/
 │   ├── app/
 │   │   ├── about/page.js        About Me
