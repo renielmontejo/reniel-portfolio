@@ -9,7 +9,7 @@ The project is in Phase 1. It has a responsive layout and placeholder pages. Tex
 - Next.js (App Router) and React
 - JavaScript
 - CSS Modules and global CSS variables
-- ESLint
+- ESLint, Playwright and axe
 - npm
 
 ## Requirements
@@ -37,6 +37,26 @@ No environment variables are needed yet. See `.env.example`.
 | `npm run build` | Create a production build                       |
 | `npm start`     | Serve the production build (run a build first)  |
 | `npm run lint`  | Check the code with ESLint                      |
+| `npm run test:e2e` | Run the browser tests (run a build first)   |
+| `npm run check` | Lint, build and run the browser tests           |
+
+## Tests
+
+The browser tests use Playwright, with axe for accessibility. Install the browser once:
+
+```bash
+npx playwright install chromium
+```
+
+Then run every check:
+
+```bash
+npm run check
+```
+
+The tests run against the production build on port 3100, so they do not clash with the development server. `npm run test:e2e` does not build. It stops with an error if the build is missing or older than the code. Run `npm run build` first, or use `npm run check`.
+
+After a run, `npx playwright show-report` opens the results. Failed tests include a trace.
 
 ## Folder structure
 
@@ -62,10 +82,13 @@ No environment variables are needed yet. See `.env.example`.
 │   │   └── TechnicalProfile/    Skills, interests and collaboration
 │   └── content/
 │       └── site.js              Sidebar content
+├── tests/
+│   └── e2e/                  Browser and accessibility tests
 ├── .env.example              Environment variable notes
 ├── AGENTS.md                 Next.js instructions for coding agents
 ├── CLAUDE.md                 Project rules for Claude Code
 ├── eslint.config.mjs         ESLint configuration
 ├── jsconfig.json             Import alias (`@/*` maps to `src/*`)
-└── next.config.mjs           Next.js options and security headers
+├── next.config.mjs           Next.js options and security headers
+└── playwright.config.js      Browser test configuration
 ```
