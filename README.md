@@ -1,34 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Reniel Montejo: Developer Portfolio
 
-## Getting Started
+The portfolio website of Reniel Montejo, software developer.
 
-First, run the development server:
+The project is in its setup phase. It currently contains one temporary page.
+
+## Stack
+
+- Next.js (App Router) and React
+- JavaScript
+- CSS Modules and global CSS variables
+- ESLint
+- npm
+
+## Requirements
+
+- Node.js 20.9 or newer
+- npm
+- Internet access when building, because `next/font` downloads Inter and JetBrains Mono from Google Fonts
+
+## Setup
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+No environment variables are needed yet. See `.env.example`.
 
-## Learn More
+## Scripts
 
-To learn more about Next.js, take a look at the following resources:
+| Command         | Purpose                                         |
+| --------------- | ----------------------------------------------- |
+| `npm run dev`   | Start the development server                    |
+| `npm run build` | Create a production build                       |
+| `npm start`     | Serve the production build (run a build first)  |
+| `npm run lint`  | Check the code with ESLint                      |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Folder structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+.
+├── src/
+│   └── app/
+│       ├── globals.css       Reset, design variables and focus styles
+│       ├── layout.js         Root layout, fonts and metadata
+│       ├── page.js           Temporary home page
+│       └── page.module.css   Styles for the home page
+├── .env.example              Environment variable notes
+├── AGENTS.md                 Next.js instructions for coding agents
+├── CLAUDE.md                 Project rules for Claude Code
+├── eslint.config.mjs         ESLint configuration
+├── jsconfig.json             Import alias (`@/*` maps to `src/*`)
+└── next.config.mjs           Next.js options and security headers
+```
