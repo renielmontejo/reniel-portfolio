@@ -1,0 +1,154 @@
+.sidebar {
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--color-line);
+  background-color: var(--color-surface);
+}
+
+.identity {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.photo {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  width: 80px;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  background-color: var(--color-page);
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+/* The label does not fit in the 80px photo. */
+.photoLabel {
+  display: none;
+}
+
+.details {
+  min-width: 0;
+}
+
+.name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+}
+
+.location,
+.role {
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    color 160ms,
+    background-color 160ms,
+    border-color 160ms;
+}
+
+.primary {
+  border-color: var(--color-ink);
+  background-color: var(--color-ink);
+  color: var(--color-surface);
+}
+
+.primary:hover {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.secondary {
+  border-color: var(--color-line);
+  background-color: var(--color-surface);
+}
+
+.secondary:hover {
+  border-color: var(--color-ink);
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    padding: var(--space-5);
+    border-right: 1px solid var(--color-line);
+    border-bottom: 0;
+  }
+
+  .identity {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .photo {
+    width: 100%;
+  }
+
+  .photoLabel {
+    display: block;
+  }
+
+  .name {
+    margin-bottom: var(--space-1);
+    font-size: 1.375rem;
+  }
+
+  .location {
+    margin-top: var(--space-1);
+  }
+
+  .role {
+    margin-top: var(--space-3);
+  }
+
+  .actions {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-line);
+  }
+
+  .button {
+    min-height: 36px;
+  }
+}
+
+@media (min-width: 1120px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+  }
+}

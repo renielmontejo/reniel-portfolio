@@ -2,7 +2,7 @@
 
 The portfolio website of Reniel Montejo, software developer.
 
-The project is in its setup phase. It currently contains one temporary page.
+The project is in Phase 1. It has a responsive layout and placeholder pages. Text in [brackets] still needs real content.
 
 ## Stack
 
@@ -43,11 +43,24 @@ No environment variables are needed yet. See `.env.example`.
 ```text
 .
 ├── src/
-│   └── app/
-│       ├── globals.css       Reset, design variables and focus styles
-│       ├── layout.js         Root layout, fonts and metadata
-│       ├── page.js           Temporary home page
-│       └── page.module.css   Styles for the home page
+│   ├── app/
+│   │   ├── about/page.js        About Me
+│   │   ├── experience/page.js   Experience
+│   │   ├── projects/page.js     All Projects
+│   │   ├── services/page.js     My Services and the contact section
+│   │   ├── globals.css          Reset, design variables, base type and focus styles
+│   │   ├── layout.js            Shared layout, fonts and title template
+│   │   ├── layout.module.css    Column layout and skip link
+│   │   ├── not-found.js         404 page
+│   │   ├── page.js              Overview
+│   │   └── page.module.css      Styles shared by the pages
+│   ├── components/              One folder per component, with its CSS Module
+│   │   ├── Icon/                Inline SVG icons
+│   │   ├── MainNav/             Main navigation (the only Client Component)
+│   │   ├── ProfileSidebar/      Photo, name, role and main links
+│   │   └── TechnicalProfile/    Skills, interests and collaboration
+│   └── content/
+│       └── site.js              Sidebar content
 ├── .env.example              Environment variable notes
 ├── AGENTS.md                 Next.js instructions for coding agents
 ├── CLAUDE.md                 Project rules for Claude Code

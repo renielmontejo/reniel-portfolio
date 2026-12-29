@@ -1,18 +1,38 @@
-.main {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: var(--space-2);
-  min-height: 100svh;
-  padding: var(--space-5) var(--space-4);
-  text-align: center;
-}
+/* Shared by the placeholder pages. */
 
-.title {
-  font-size: 2rem;
-  line-height: 1.2;
-}
-
-.status {
+.intro {
+  margin-top: var(--space-2);
   color: var(--color-muted);
+}
+
+.contact {
+  margin-top: var(--space-5);
+  padding: var(--space-5);
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+  /* Added to the scroll-padding-top that clears the sticky nav. */
+  scroll-margin-top: var(--space-4);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+  margin-top: var(--space-2);
+  list-style: none;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-decoration-color: var(--color-line);
+  text-underline-offset: 4px;
+  transition: text-decoration-color 160ms;
+}
+
+.link:hover {
+  text-decoration-color: var(--color-ink);
 }
