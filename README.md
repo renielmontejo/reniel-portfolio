@@ -60,6 +60,10 @@ After a run, `npx playwright show-report` opens the results. Failed tests includ
 
 GitHub Actions runs `npm audit` and `npm run check` on pull requests and on pushes to `main`. If a run fails, its test report is kept for 7 days.
 
+## Before launch
+
+- Remove noindex and its test
+
 ## Folder structure
 
 ```text

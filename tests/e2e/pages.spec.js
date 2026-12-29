@@ -30,6 +30,17 @@ test("every page has a unique title", async ({ page }) => {
   expect(new Set(titles).size).toBe(pages.length);
 });
 
+// Remove at launch, together with the robots setting in src/app/layout.js.
+test("every page is hidden from search engines", async ({ page }) => {
+  for (const { path } of pages) {
+    await page.goto(path);
+    await expect(page.locator('meta[name="robots"]'), path).toHaveAttribute(
+      "content",
+      "noindex, nofollow",
+    );
+  }
+});
+
 test("an unknown URL returns 404 with links to Overview and Projects", async ({
   page,
 }) => {
